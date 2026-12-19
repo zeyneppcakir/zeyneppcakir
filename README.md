@@ -12,7 +12,7 @@ I am interested in Artificial Intelligence, Machine Learning, Deep Learning, and
 - 📱 Experience in mobile application development with Flutter, Android (Java), and React Native.
 - 💻 Interested in backend development, REST APIs, and AI-powered applications.
 - 📚 Currently improving my knowledge of Machine Learning, Deep Learning, and Python.
-- 🔬 Interested in academic research and pursuing graduate studies in Computer Engineering and Artificial Intelligence.
+- 🔬 Interested in academic research and emerging technologies in Artificial Intelligence and Computer Science.
 
 ## 🛠️ Tech Stack
 
